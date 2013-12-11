@@ -16,13 +16,13 @@ pip install --proxy PROXY_HOST:PROXY_PORT --upgrade setuptools
 * Python dependencies for Naarad
 <pre>
 As sudo/root,
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade pyparsing
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade numpy
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade matplotlib
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade lxml
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade pygal
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade argparse
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade pytz
+pip install --upgrade pyparsing
+pip install --upgrade numpy
+pip install --upgrade matplotlib
+pip install --upgrade lxml
+pip install --upgrade pygal
+pip install --upgrade argparse
+pip install --upgrade pytz
 </pre>
 * List versions of installed python dependencies for naarad. Versions should match or exceed whats listed below
 <pre>
