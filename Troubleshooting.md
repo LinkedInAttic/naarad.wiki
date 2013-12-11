@@ -1,4 +1,4 @@
-## Installation issues
+### Installation issues
 Follow the [Installation](https://github.com/linkedin/naarad/wiki/Installation) instructions on to install naarad and its necessary prerequisites. We have found that the steps below should help address most issues encountered during installation of dependencies, specially matplotlib.
 
 * OS dependencies
