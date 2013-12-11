@@ -1,3 +1,5 @@
+[Home](Home) [Supported Metrics](Supported Metrics) [Installation](Installation) [Usage](Usage) [Examples](Examples) [Screenshots](Screenshots) [Troubleshooting](Troubleshooting)
+
 ## Overview
 
 Naarad is a highly configurable system analysis tool that parses and plots timeseries data for better visual correlation. It can be used for performance analysis of your service/application. You collect data for the metrics you want to monitor and:
@@ -17,3 +19,4 @@ Features
 ## How is it different?
 
 Many tools and frameworks like Zenoss, rrdtool etc have solved the use-case of metric collection, parsing and plotting. Naarad has an overlap in functionality with these tools, but the main advantage of naarad is in its flexibility, which lets it be a powerful tool for performance investigations. Naarad users are performance experts who need to look for 'needle in a haystack'. Naarad was built to support this use-case. 
+
