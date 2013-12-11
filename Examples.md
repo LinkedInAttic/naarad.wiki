@@ -10,3 +10,5 @@ SAR example:
 bin/naarad -i test/data/logs/ -o ~/tmp/naarad test/conf/config-sar 
 </pre>
 View Results.html in firefox (Chrome complains about cross-domain issues). Note that the sar config specifies plotting graphs using dygraphs.
+
+[Screenshots](Screenshots)
