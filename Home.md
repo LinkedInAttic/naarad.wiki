@@ -1,4 +1,4 @@
-[Home](Home) [Supported Metrics](Supported Metrics) [Installation](Installation) [Usage](Usage) [Examples](Examples) [Screenshots](Screenshots) [Troubleshooting](Troubleshooting)
+[Home](Home) || [Supported Metrics](Supported Metrics) || [Installation](Installation) || [Usage](Usage) || [Examples](Examples) || [Screenshots](Screenshots) || [Troubleshooting](Troubleshooting)
 
 ## Overview
 
