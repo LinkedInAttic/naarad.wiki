@@ -10,8 +10,8 @@ sudo yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-de
 As sudo/root,
 easy_install -U distribute
 easy_install -U setuptools
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade distribute
-pip install --proxy PROXY_HOST:PROXY_PORT --upgrade setuptools
+pip install --upgrade distribute
+pip install --upgrade setuptools
 </pre>
 * Python dependencies for Naarad
 <pre>
