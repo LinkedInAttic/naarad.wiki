@@ -1,4 +1,3 @@
-### Installation
 * Check out Naarad code:
 <pre>
 git clone https://github.com/linkedin/naarad.git
