@@ -1,5 +1,5 @@
 ## Installation issues
-Follow the Installation instructions on to install naarad and its necessary prerequisites.
+Follow the Installation instructions on to install naarad and its necessary prerequisites. We have found that the steps below should help address most issues encountered during installation of dependencies, specially matplotlib.
 
 * OS dependencies
 <pre>
@@ -27,7 +27,6 @@ pip install --proxy PROXY_HOST:PROXY_PORT --upgrade pytz
 * List versions of installed python dependencies for naarad. Versions should match or exceed whats listed below
 <pre>
 pip list | grep -e numpy -e matplotlib -e pygal -e lxml -e argparse -e lxml -e pyparsing -e pytz
- 
 argparse (1.2.1)
 pyparsing (2.0.1)
 pytz (2013.8)
