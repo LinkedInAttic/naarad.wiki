@@ -1,4 +1,6 @@
 Here are some example screenshots of reports produced by Naarad:
+* Naaarad Report
+![Sample Analysis Report](https://github.com/linkedin/naarad/raw/master/examples/screenshots/naarad_report.png)
 * Jmeter Analysis
 ![Sample Jmeter Analysis Graph](https://github.com/linkedin/naarad/raw/master/examples/screenshots/naarad-jmeter-screenshots.png)
 * Sar Analysis
