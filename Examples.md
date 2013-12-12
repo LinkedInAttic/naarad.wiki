@@ -1,3 +1,5 @@
+[ [Home](wiki) || [Supported Metrics](wiki/Supported-Metrics) || [Installation](wiki/Installation) || [Usage](wiki/Usage) || [Examples](wiki/Examples) || [Screenshots](wiki/Screenshots) || [Troubleshooting](wiki/Troubleshooting) ]
+
 Some logs and config files are included in the source code. You can run these commands to try naarad out.
 GC example:
 <pre>
