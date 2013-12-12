@@ -1,14 +1,14 @@
 Naarad needs a config file that lists all the metrics and the graphing options. Example config files can be found in naarad/examples/conf directory. Here is a sample config:
 <pre>
 [GC]
-infile=/home/ritesh/logs/gc.log
+infile=/tmp/logs/gc.log
 gc-options=GC appstop alloc promo used0 used1 used commit0 commit1 commit gen0 gen0t gen0usr gen0sys cmsIM cmsRM cmsRS GC cmsCM
 
 [SAR-cpuusage]
-infile=/home/ritesh/logs/sar.cpuusage.out
+infile=/tmp/logs/sar.cpuusage.out
  
 [GRAPH]
-outdir=/home/ritesh/naarad-out
+outdir=/tmp/naarad-out
 </pre>
 The config is in INI format with each section describing details about each metric and a special section called GRAPH specifying details about the graphing options.
 
@@ -32,7 +32,7 @@ graphs=GC.GC,all GC.cmsRM,GC.cmsIM,GC.gen0t GC.promo,GC.alloc
 </pre>
 And run it as:
 <pre>
- naarad config -i /home/ritesh/logs -o /home/ritesh/naarad-out
+ naarad config -i /tmp/logs -o /tmp/naarad-out
 </pre>
 ### Templates
 
@@ -60,7 +60,7 @@ Naarad supports basic calculation over a single metric. In particular, it suppor
 These metrics can be defined by adding a calc_metrics option in metric definition. Example config:
 <pre>
 [GC]
-infile=/home/ritesh/logs/loggc-small
+infile=/tmp/logs/loggc-small
 gc-options=alloc promo
 calc_metrics=alloc-rate=rate(alloc) promo-rate=rate(promo) alloc-diff=diff(alloc)
 </pre>
