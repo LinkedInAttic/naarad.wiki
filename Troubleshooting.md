@@ -36,3 +36,7 @@ pygal (1.2.0)
 numpy (1.7.0)
 matplotlib (1.3.1)
 </pre>
+
+### Runtime Questions
+Q. naarad does not recognize the timestamp in my data files.
+A. You can find the list of timestamp formats naarad currently supports @ https://github.com/linkedin/naarad/wiki/Supported-Timestamp-Formats
