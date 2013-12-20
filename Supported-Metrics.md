@@ -1,5 +1,3 @@
-[ [Home](wiki) || [Supported Metrics](wiki/Supported-Metrics) || [Installation](wiki/Installation) || [Usage](wiki/Usage) || [Examples](wiki/Examples) || [Screenshots](wiki/Screenshots) || [Troubleshooting](wiki/Troubleshooting) ]
-
 The following metric types are supported currently:
 * GC logs
 * Generic metrics in CSV format
