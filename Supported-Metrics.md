@@ -4,6 +4,9 @@ The following metric types are supported currently:
 * All singly printed SAR logs
 * INNOTOP logs
 * Jmeter JTL/XML Files
+* /proc/vmstat
+* /proc/meminfo
+* /proc/zoneinfo
 
 ### Section naming convention
 Metric type is currently inferred from the name of the section. So the section name should follow this convention:
