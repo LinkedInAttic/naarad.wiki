@@ -1,4 +1,4 @@
-[ [Home](wiki) || [Supported Metrics](wiki/Supported-Metrics) || [Installation](wiki/Installation) || [Usage](wiki/Usage) || [Examples](wiki/Examples) || [Screenshots](wiki/Screenshots) || [Troubleshooting](wiki/Troubleshooting) ]
+[ [Home](https://github.com/linkedin/naarad/wiki) || [Supported Metrics](Supported-Metrics) || [Installation](Installation) || [Usage](Usage) || [Examples](Examples) || [Screenshots](Screenshots) || [Troubleshooting](Troubleshooting) ]
 
 The following metric types are supported currently:
 * GC logs
@@ -86,4 +86,3 @@ Naarad supports various sar metrics, each one as its own metric. Supported metri
 * SAR-tcp using command: sar -n TCP 1
 * SAR-etcp using command: sar -n ETCP 1
 * SAR-sock using command: sar -n SOCK 1
-
