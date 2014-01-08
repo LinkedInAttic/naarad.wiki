@@ -1,5 +1,3 @@
-[ [Home](https://github.com/linkedin/naarad/wiki) || [Supported Metrics](Supported-Metrics) || [Installation](Installation) || [Usage](Usage) || [Examples](Examples) || [Screenshots](Screenshots) || [Troubleshooting](Troubleshooting) ]
-
 Some logs and config files are included in the source code. You can run these commands to try naarad out.
 GC example:
 <pre>
