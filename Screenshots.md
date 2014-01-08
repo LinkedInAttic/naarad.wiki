@@ -1,5 +1,3 @@
-[ [Home](https://github.com/linkedin/naarad/wiki) || [Supported Metrics](Supported-Metrics) || [Installation](Installation) || [Usage](Usage) || [Examples](Examples) || [Screenshots](Screenshots) || [Troubleshooting](Troubleshooting) ]
-
 Here are some example screenshots of reports produced by Naarad:
 * Naaarad Report
 ![Sample Analysis Report](https://github.com/linkedin/naarad/raw/master/examples/screenshots/naarad_report.png)
