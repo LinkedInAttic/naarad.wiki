@@ -1,5 +1,3 @@
-[ [Home](https://github.com/linkedin/naarad/wiki) || [Supported Metrics](Supported-Metrics) || [Installation](Installation) || [Usage](Usage) || [Examples](Examples) || [Screenshots](Screenshots) || [Troubleshooting](Troubleshooting) ]
-
 The following metric types are supported currently:
 * GC logs
 * Generic metrics in CSV format
