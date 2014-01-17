@@ -64,3 +64,21 @@ infile=/tmp/logs/loggc-small
 gc-options=alloc promo
 calc_metrics=alloc-rate=rate(alloc) promo-rate=rate(promo) alloc-diff=diff(alloc)
 </pre>
+
+### SLAs
+
+Naarad also supports basic SLAs to pass or fail a performance run based on rules over metric stats. The SLA rules can be specified in the config in each metric section. The attribute name should be the sub_metric name with a '.sla' suffix and the value should be space separated list of rules. E.g.,
+
+<pre>
+[GC-machine1]
+infile=/tmp/logs/gc.log
+gc-options=GC alloc promo
+GC.sla=mean<0.05 p50<0.05 p99<0.05
+</pre>
+
+Naarad generates a results file for each metric called <metric-name>.sla.csv. The file reports each sla rule and whether it passed or failed (last column):
+<pre>
+GC,mean,0.05,lt,0.0365469535637,True
+GC,p50,0.05,lt,0.0352635,True
+GC,p99,0.05,lt,0.06489572,False
+</pre>
