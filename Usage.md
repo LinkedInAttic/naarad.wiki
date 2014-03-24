@@ -14,7 +14,7 @@ The config is in INI format with each section describing details about each metr
 
 Once you have a config describing all your metrics, parsing and plotting needs, just call naarad with the config file as its argument and it should produce all the plots in a basic html report in the outdir specified in config
 <pre>
- naarad config
+ naarad -c config
 </pre>
 Naarad can also take command line arguments: -i or --input_dir and -o or --output_dir. If input_dir is specified, all the infile options in the config are assumed to be relative to input_dir. User can also specify output_dir on command line and skip specifying the outdir option in the config. But if outdir is specified in the config, that takes precedence.
 
@@ -32,16 +32,16 @@ graphs=GC.GC,all GC.cmsRM,GC.cmsIM,GC.gen0t GC.promo,GC.alloc
 </pre>
 And run it as:
 <pre>
- naarad config -i /tmp/logs -o /tmp/naarad-out
+ naarad -c config -i /tmp/logs -o /tmp/naarad-out
 </pre>
 ### Templates
 
 Naarad comes with pre-built configs that you can use directly for simple cases. The templates are for GC and SAR, and can be used as:
 <pre>
-bin/naarad --i test/data/logs/ -o ~/tmp/naarad template:gc
+bin/naarad --i test/data/logs/ -o ~/tmp/naarad -c template:gc
 </pre>
 <pre>
-bin/naarad --i test/data/logs/ -o ~/tmp/naarad template:sar
+bin/naarad --i test/data/logs/ -o ~/tmp/naarad -c template:sar
 </pre>
 
 ### User-defined Templates
