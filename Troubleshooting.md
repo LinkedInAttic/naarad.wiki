@@ -6,7 +6,7 @@ Follow the [Installation](https://github.com/linkedin/naarad/wiki/Installation) 
 **Linux**
 <pre>
 As sudo/root, 
-yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel libxslt-devel
+yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel libxslt-devel pip
 </pre>
 
 **OSX**
