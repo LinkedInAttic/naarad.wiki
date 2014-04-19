@@ -7,3 +7,5 @@ git clone https://github.com/linkedin/naarad.git
 <pre>
 cd naarad; pip install -r requirements.txt
 </pre>
+
+Please check the Troubleshooting wiki for more details if you face problems installing naarad.
