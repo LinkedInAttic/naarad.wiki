@@ -3,12 +3,12 @@ GC example:
 <pre>
 bin/naarad -i examples/logs/ -o ~/tmp/naarad -c examples/conf/config-gc
 </pre>
-This generates a results in ~/tmp/naarad. Fire up a browser to view ~/tmp/naarad/Report.html to see all the plots in one place.
+This generates a results in ~/tmp/naarad. Fire up a browser to view ~/tmp/naarad/summary.html to see the report.
 
 SAR example:
 <pre>
 bin/naarad -i test/data/logs/ -o ~/tmp/naarad -c test/conf/config-sar 
 </pre>
-View Results.html in firefox (Chrome complains about cross-domain issues). Note that the sar config specifies plotting graphs using dygraphs.
+View summary.html in firefox (Chrome complains about cross-domain issues). Note that the sar config specifies plotting graphs using dygraphs.
 
 [Screenshots](Screenshots)
