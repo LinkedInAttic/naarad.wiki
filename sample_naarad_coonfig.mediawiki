@@ -1,0 +1,111 @@
+<pre>
+[GC]
+infile=%(instance)s_gc.log
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+important_sub_metrics=GCPause g1-pause-cleanup g1-pause-young g1-pause-mixed g1-pause-remark g1-young-cpu.real g1-mixed-cpu.real
+GCPause.sla=max&lt;0.2 mean&lt;0.1
+
+[SAR-cpuhz]
+infile=sar.cpuhz.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-cpuusage]
+infile=sar.cpuusage.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[PROCMEMINFO]
+infile=proc.meminfo.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[PROCVMSTAT]
+infile=proc.vmstat.out
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[PROCZONEINFO]
+infile=proc.zoneinfo.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-device]
+infile=sar.device.out
+hostname=%(server)s
+devices=sda sdb
+options=tps rd_sec/s wr_sec/s avgrq-sz avgqu-sz await svctm %util
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-memory]
+infile=sar.memory.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-memutil]
+infile=sar.memutil.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-paging]
+infile=sar.paging.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-swapping]
+infile=sar.swapping.out
+hostname=%(server)s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-edev]
+infile=sar.edev.out
+hostname=%(server)s
+options=rxerr/s txerr/s coll/s rxdrop/s txdrop/s txcarr/s rxfram/s rxfifo/s txfifo/s
+devices=eth0 eth1
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-tcp]
+infile=sar.tcp.out
+hostname=%(server)s
+options=active/s passive/s iseg/s oseg/s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-etcp]
+infile=sar.etcp.out
+hostname=%(server)s
+options=atmptf/s estres/s retrans/s isegerr/s orsts/s
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-sock]
+infile=sar.sock.out
+hostname=%(server)s
+options=totsck tcpsck udpsck rawsck ip-frag tcp-tw
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+[SAR-network]
+infile=sar.network.out
+hostname=%(server)s
+options=rxpck/s txpck/s rxkB/s txkB/s rxcmp/s txcmp/s rxmcst/s
+devices=eth0 eth1
+ts_start=%(start_time)s
+ts_end=%(end_time)s
+
+
+[GRAPH]
+graphs=GC.GCPause,GC.g1-pause-cleanup GC.GCPause,GC.g1-pause-young GC.GCPause,GC.g1-pause-mixed GC.GCPause,GC.g1-pause-remark
+</pre>
