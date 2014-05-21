@@ -1,7 +1,24 @@
 # Installation issues
 Follow the [Installation](https://github.com/linkedin/naarad/wiki/Installation) instructions to install naarad and its necessary prerequisites. We have found that the steps below should help address most issues encountered during installation of dependencies, specially matplotlib.
 
+
+## Python version
+
+If there are multiple python versions on you system, you should pick a version to work with and use pip for that version. 
+
+Let's say you pick python 2.6, then make sure to run pip2.6 when installing requirements.
+
+## Pip version
+
+Some machines may have multiple versions of pip installed. If you are facing problems with some naarad requirements (e.g., if pip says requirement is satisfied, but naarad still doesn't work), make sure that you are using the "system" version of pip, usually in /usr/local/bin/pip. 
+
+<pre>$ which pip
+/usr/local/bin/pip
+</pre>
+
 ## OS dependencies
+
+In general, most issues with naarad installation are due to matplotlib. Here are some steps below to fix matplotlib installation and other general installation issues.
 
 ### Linux
 As sudo/root, 
@@ -12,30 +29,18 @@ yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel l
 ### OSX
 Install XQuartz (http://xquartz.macosforge.org/landing/) to satisfy freetype dependency for matplotlib.
 
-## python version
-
-If there are multiple python versions on you system, you might want to pick a version to work with and run pip for that version. Let's say you pick python 2.6, then make sure to run pip2.6 when installing requirements.
-
-## pip version
-
-Ensure that you are using the system version of pip. Some machines have many pip version installed. If you are facing problems with some requirements (pip says requirement satisfied, but naarad still doesn't work), use the "system" version of pip, usually in /usr/local/bin/pip. 
-
-<pre>$ which pip
-/usr/local/bin/pip
-</pre>
 
 ## distribute / setuptools issue
-Ensure setuptools/distribute are up to date.
+Ensure setuptools/distribute are up to date. As sudo/root,
 <pre>
-As sudo/root,
 easy_install -U distribute
 easy_install -U setuptools
 pip install --upgrade distribute
 pip install --upgrade setuptools
 </pre>
-## Python dependencies for Naarad
+
+## Python dependencies for Naarad. As sudo/root,
 <pre>
-As sudo/root,
 pip install --upgrade pyparsing
 pip install --upgrade numpy
 pip install --upgrade matplotlib
@@ -44,11 +49,12 @@ pip install --upgrade pygal
 pip install --upgrade argparse
 pip install --upgrade pytz
 </pre>
+
 ## Package versions
-List versions of installed python dependencies for naarad. Versions should match or exceed whats listed below
+List versions of installed python dependencies for naarad. Versions should match or exceed whats listed in [requirements.txt](https://github.com/linkedin/naarad/blob/master/requirements.txt)
 <pre>
 pip list | grep -e numpy -e matplotlib -e pygal -e lxml -e argparse -e lxml -e pyparsing -e pytz
-argparse (1.2.1)
+argparse (1.1)
 pyparsing (2.0.1)
 pytz (2013.8)
 lxml (3.2.4)
