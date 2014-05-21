@@ -29,6 +29,9 @@ yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel l
 ### OSX
 Install XQuartz (http://xquartz.macosforge.org/landing/) to satisfy freetype dependency for matplotlib.
 
+## numpy installation issues
+
+If `pip install numpy` fails, most likely you need python development packages from `python-dev` or `python-devel`. User your system's package manager to satisfy those requirements (e.g., yum for red-hat and apt-get for ubuntu)
 
 ## distribute / setuptools issue
 Ensure setuptools/distribute are up to date. As sudo/root,
