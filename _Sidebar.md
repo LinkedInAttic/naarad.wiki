@@ -6,6 +6,7 @@
     1. [System Metrics using `sar`](Supported-Metrics#system-metrics-using-sar)
 1. [Installation](Installation) 
 1. [Usage](Usage)
+    1. [Data Collection[(Usage#collecting-data--metrics)
     1. [Config](Usage#config)
     1. [Templates](Usage#templates)
     1. [User-defined templates](Usage#user-defined-templates)
