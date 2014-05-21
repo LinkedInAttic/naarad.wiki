@@ -1,3 +1,14 @@
+### Collecting Data / Metrics
+
+Naarad provides a [shell script](https://github.com/linkedin/naarad/blob/master/bin/sar.sh) to help you collect the performance metrics that you can then later feed into naarad to analyze. The script collects Linux system metrics in logs using `sar` and `top` commands, and `/proc/meminfo`, `/proc/vmstat` and `/proc/zoneinfo` files.
+
+Copy the script to the machines that are you want to analyze and then run it to start collecting data. You will need to give it an argument specifying where to save the logs.
+<pre>
+./sar.sh /tmp/logs
+</pre>
+
+You can also update the parameters `COUNT` and `INTERVAL` in `sar.sh` to customize how many times and how frequently to collect metrics. By default, it is set to collect `sar` data every 2 seconds for 450 times, so in total, for 15 minutes.
+
 ### Config
 
 Naarad needs a config file that lists all the metrics and the graphing options. Example config files can be found in naarad/examples/conf directory. Here is a sample config:
