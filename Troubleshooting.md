@@ -18,12 +18,17 @@ Some machines may have multiple versions of pip installed. If you are facing pro
 
 ## OS dependencies
 
-In general, most issues with naarad installation are due to matplotlib. Here are some steps below to fix matplotlib installation and other general installation issues.
+In general, most issues with naarad installation are due to `matplotlib`. Here are some steps below to fix matplotlib installation and other general installation issues.
 
 ### Linux
-As sudo/root, 
+On Redhat, 
 <pre>
-yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel libxslt-devel pip
+sudo yum install gcc gcc-c++ python-devel freetype-devel libpng-devel libxml2-devel libxslt-devel pip
+</pre>
+
+On Ubuntu,
+<pre>
+sudo apt-get install gcc python-dev libfreetype6-dev libpng12-dev
 </pre>
 
 ### OSX
