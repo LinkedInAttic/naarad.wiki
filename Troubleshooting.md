@@ -49,7 +49,9 @@ If `pip install numpy` fails, most likely you need python development packages f
 
 
 
-## Python dependencies for Naarad. As sudo/root,
+## Python dependencies for Naarad. 
+
+As sudo/root,
 <pre>
 pip install --upgrade pyparsing
 pip install --upgrade numpy
