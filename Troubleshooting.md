@@ -25,6 +25,20 @@ pip install --upgrade distribute
 pip install --upgrade setuptools
 </pre>
 
+## numpy installation issues
+
+If `pip install numpy` fails, most likely you need python development packages from `python-dev` or `python-devel`. 
+
+On Redhat, 
+<pre>
+sudo yum install python-devel
+</pre>
+
+On Ubuntu,
+<pre>
+sudo apt-get install python-dev
+</pre>
+
 ## Matplotlib installation issues
 
 In general, most issues with naarad installation are due to `matplotlib`. Here are some steps below to fix matplotlib installation and other general installation issues. If there are still issues installing matplotlib, check out their [installation page](http://matplotlib.org/1.3.1/users/installing.html).
@@ -42,12 +56,6 @@ sudo apt-get install gcc python-dev libfreetype6-dev libpng12-dev
 
 ### OSX
 Install XQuartz (http://xquartz.macosforge.org/landing/) to satisfy freetype dependency for matplotlib.
-
-## numpy installation issues
-
-If `pip install numpy` fails, most likely you need python development packages from `python-dev` or `python-devel`. User your system's package manager to satisfy those requirements (e.g., yum for red-hat and apt-get for ubuntu)
-
-
 
 ## Python dependencies for Naarad. 
 
