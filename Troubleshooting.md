@@ -25,7 +25,7 @@ pip install --upgrade distribute
 pip install --upgrade setuptools
 </pre>
 
-## numpy installation issues
+## Numpy installation issues
 
 If `pip install numpy` fails, most likely you need python development packages from `python-dev` or `python-devel`. 
 
@@ -57,20 +57,8 @@ sudo apt-get install gcc python-dev libfreetype6-dev libpng12-dev
 ### OSX
 Install XQuartz (http://xquartz.macosforge.org/landing/) to satisfy freetype dependency for matplotlib.
 
-## Python dependencies for Naarad. 
-
-As sudo/root,
-<pre>
-pip install --upgrade pyparsing
-pip install --upgrade numpy
-pip install --upgrade matplotlib
-pip install --upgrade lxml
-pip install --upgrade pygal
-pip install --upgrade argparse
-pip install --upgrade pytz
-</pre>
-
 ## Package versions
+
 List versions of installed python dependencies for naarad. Versions should match or exceed whats listed in [requirements.txt](https://github.com/linkedin/naarad/blob/master/requirements.txt)
 <pre>
 pip list | grep -e numpy -e matplotlib -e pygal -e lxml -e argparse -e lxml -e pyparsing -e pytz
@@ -81,6 +69,18 @@ lxml (3.2.4)
 pygal (1.2.0)
 numpy (1.7.0)
 matplotlib (1.3.1)
+</pre>
+
+If the package versions are lower than listed above, use the following commands to upgrade them:
+
+<pre>
+pip install --upgrade pyparsing
+pip install --upgrade numpy
+pip install --upgrade matplotlib
+pip install --upgrade lxml
+pip install --upgrade pygal
+pip install --upgrade argparse
+pip install --upgrade pytz
 </pre>
 
 # Runtime Questions
