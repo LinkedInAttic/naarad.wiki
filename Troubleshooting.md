@@ -16,9 +16,18 @@ Some machines may have multiple versions of pip installed. If you are facing pro
 /usr/local/bin/pip
 </pre>
 
-## OS dependencies
+## distribute / setuptools issue
+Ensure setuptools/distribute are up to date. As sudo/root,
+<pre>
+easy_install -U distribute
+easy_install -U setuptools
+pip install --upgrade distribute
+pip install --upgrade setuptools
+</pre>
 
-In general, most issues with naarad installation are due to `matplotlib`. Here are some steps below to fix matplotlib installation and other general installation issues.
+## Matplotlib installation issues
+
+In general, most issues with naarad installation are due to `matplotlib`. Here are some steps below to fix matplotlib installation and other general installation issues. If there are still issues installing matplotlib, check out their [installation page](http://matplotlib.org/1.3.1/users/installing.html).
 
 ### Linux
 On Redhat, 
@@ -38,14 +47,7 @@ Install XQuartz (http://xquartz.macosforge.org/landing/) to satisfy freetype dep
 
 If `pip install numpy` fails, most likely you need python development packages from `python-dev` or `python-devel`. User your system's package manager to satisfy those requirements (e.g., yum for red-hat and apt-get for ubuntu)
 
-## distribute / setuptools issue
-Ensure setuptools/distribute are up to date. As sudo/root,
-<pre>
-easy_install -U distribute
-easy_install -U setuptools
-pip install --upgrade distribute
-pip install --upgrade setuptools
-</pre>
+
 
 ## Python dependencies for Naarad. As sudo/root,
 <pre>
