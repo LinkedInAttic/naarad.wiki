@@ -10,11 +10,11 @@ sudo pip install numpy
 sudo pip install -r requirements.txt
 </pre>
 
-Please check the [Troubleshooting](Troubleshooting) wiki for more details if you face problems installing naarad.
-
 If you have problems in installing the requirements, it is likely due to one of the following issues:
 
 1. [Python version](Troubleshooting#python-version)
 1. [Pip version](Troubleshooting#pip-version)
 1. [numpy installation issues](Troubleshooting#numpy-installation-issues)
 1. [matplotlib installation issues](Troubleshooting#matplotlib-installation-issues)
+
+Please check the [Troubleshooting](Troubleshooting) wiki for more details if you face problems installing naarad.
