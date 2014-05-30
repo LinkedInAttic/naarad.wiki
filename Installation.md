@@ -8,7 +8,7 @@ git clone https://github.com/linkedin/naarad.git
 cd naarad
 sudo pip install -r requirements.txt
 </pre>
-1. (Optional Step) For optional features like static charts (PNG) and overlaid charts, install the optional requirements. Naarad works without these libraries.
+1. (Optional Step) For optional features like static charts (PNG) and overlaid charts, install the optional requirements. 
 <pre>
 sudo pip install -r optional_requirements.txt
 </pre>
