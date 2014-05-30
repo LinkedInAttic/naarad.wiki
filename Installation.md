@@ -6,8 +6,11 @@ git clone https://github.com/linkedin/naarad.git
 1. Install the necessary Python libraries using PIP.
 <pre>
 cd naarad
-sudo pip install numpy
 sudo pip install -r requirements.txt
+</pre>
+1. (Optional Step) For optional features like static charts (PNG) and overlaid charts, install the optional requirements. Naarad works without these libraries.
+<pre>
+sudo pip install -r optional_requirements.txt
 </pre>
 
 If you have problems in installing the requirements, it is likely due to one of the following issues:
