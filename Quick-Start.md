@@ -28,4 +28,4 @@ This is a "Getting Started" guide for using naarad to analyze performance of a s
 
     Open summary.html or report.html in naarad's output directory (from step 4 above) to investigate the performance issue.
 
-For more details and config options see [Usage](wiki/Usage) section.
+For more details and config options see [Usage](Usage) section.
