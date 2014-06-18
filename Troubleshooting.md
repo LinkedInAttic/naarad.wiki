@@ -87,3 +87,7 @@ pip install --upgrade pytz
 Q. naarad does not recognize the timestamp in my data files.
 
 A. You can find the list of timestamp formats naarad currently supports @ https://github.com/linkedin/naarad/wiki/Supported-Timestamp-Formats
+
+# Javascript Charting Issues
+Q. Charting does not work when I load naarad reports locally from the filesystem in Google Chrome
+A. Google Chrome by default blocks ajax calls to file resources. The workaround is to start Chrome with "--allow-file-access-from-files" parameter.
