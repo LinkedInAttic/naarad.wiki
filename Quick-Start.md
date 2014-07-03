@@ -10,7 +10,7 @@ This is a "Getting Started" guide for using naarad to analyze performance of a s
 
 2. Run tests
 
-    Run your performance test. Or wait for something interesting to happen if its a live server :)
+    Run your performance test. Or wait for something interesting to happen if it's a live server!
 
 3. Stop performance data collection
 
