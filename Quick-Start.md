@@ -26,6 +26,8 @@ This is a "Getting Started" guide for using naarad to analyze performance of a s
 
 5. View naarad report
 
-    Open `summary.html` or `report.html` in naarad's output directory (from step 4 above) to investigate the performance issue. If you are using Chrome, it will block local Javascript from running correctly, you can easily serve the pages by running `python -m SimpleHTTPServer` in the `naarad_output` folder and browse to `localhost:8000/report.html` or `localhost:8000/summary.html` for the reports.
+    Open `summary.html` or `report.html` in naarad's output directory (from step 4 above) to investigate the performance issue. 
+
+    If you are using Chrome, it will block local Javascript from running correctly, you can easily serve the pages by going into the `naarad_output` folder and running `python -m SimpleHTTPServer`. Then browse to `localhost:8000/report.html` or `localhost:8000/summary.html` for the reports.
 
 For more details and config options see [Usage](Usage) section.
