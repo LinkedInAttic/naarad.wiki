@@ -14,7 +14,7 @@ This is a "Getting Started" guide for using naarad to analyze performance of a s
 
 3. Stop performance data collection
 
-    If you want to, kill sar.sh
+    To stop data collection kill the `sar.sh` process(es).
 
 4. Run naarad
 
