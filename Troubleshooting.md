@@ -1,10 +1,9 @@
 # Installation issues
 Follow the [Installation](https://github.com/linkedin/naarad/wiki/Installation) instructions to install naarad and its necessary prerequisites. We have found that the steps below should help address most issues encountered during installation of dependencies, specially matplotlib.
 
-
 ## Python version
 
-If there are multiple python versions on you system, you should pick a version to work with and use pip for that version. 
+If there are multiple python versions on your system, you should pick a version to work with and use pip for that version. 
 
 Let's say you pick python 2.6, then make sure to run pip2.6 when installing requirements.
 
@@ -91,4 +90,12 @@ A. You can find the list of timestamp formats naarad currently supports @ https:
 # Javascript Charting Issues
 Q. Charting does not work when I load naarad reports locally from the filesystem in Google Chrome?
 
-A. Google Chrome by default blocks ajax calls to file resources. The workaround is to start Chrome with "--allow-file-access-from-files" parameter.
+A. Google Chrome by default blocks ajax calls to file resources. The workaround is to start Chrome with `--allow-file-access-from-files` parameter.
+
+A. You can also go into the `naarad_output` folder and running:
+
+<pre>
+python -m SimpleHTTPServer
+</pre>
+
+This will host a simple HTTP server in the directory so that you can then browse to `localhost:8000/report.html` or `localhost:8000/summary.html` for the reports and the loading will work.
