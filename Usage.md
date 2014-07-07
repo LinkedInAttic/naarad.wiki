@@ -47,23 +47,7 @@ And run it as:
 <pre>
  naarad -c config -i /tmp/logs -o /tmp/naarad-out
 </pre>
-### Templates
 
-Naarad comes with pre-built configs that you can use directly for simple cases. The templates are for GC and SAR, and can be used as:
-<pre>
-bin/naarad --i test/data/logs/ -o ~/tmp/naarad -c template:gc
-</pre>
-<pre>
-bin/naarad --i test/data/logs/ -o ~/tmp/naarad -c template:sar
-</pre>
-
-### User-defined Templates
-
-For repeated usage, you can also define your own configs in `$HOME/.naarad/templates.txt` and use them in command line. The format of `templates.txt` should be something like this (template name followed by template location):
-<pre>
-template:conf1 http://your-webserver.org/naarad-conf/config1 
-template:conf2 http://your-webserver.org/naarad-conf/config2
-</pre>
 ### Calculated metrics
 
 Naarad supports basic calculation over a single metric. In particular, it supports calculating rate and diff.
