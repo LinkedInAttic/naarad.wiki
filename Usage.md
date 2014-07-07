@@ -11,7 +11,7 @@ You can also update the parameters `COUNT` and `INTERVAL` in `sar.sh` to customi
 
 ### Config
 
-Naarad needs a config file that lists all the metrics and the graphing options. Example config files can be found in naarad/examples/conf directory. Here is a sample config:
+Naarad needs a config file that lists all the metrics and the graphing options. Example config files can be found in `naarad/examples/conf` directory. Here is a sample config:
 <pre>
 [GC]
 infile=/tmp/logs/gc.log
@@ -29,7 +29,7 @@ Once you have a config describing all your metrics, parsing and plotting needs, 
 <pre>
  naarad -c config
 </pre>
-Naarad can also take command line arguments: -i or --input_dir and -o or --output_dir. If input_dir is specified, all the infile options in the config are assumed to be relative to input_dir. User can also specify output_dir on command line and skip specifying the outdir option in the config. But if outdir is specified in the config, that takes precedence.
+Naarad can also take command line arguments: `-i` or `--input_dir` and `-o` or `--output_dir`. If `input_dir` is specified, all the `infile` options in the config are assumed to be relative to `input_dir`. User can also specify `output_dir` on command line and skip specifying the `outdir` option in the config. But if `outdir` is specified in the config, that takes precedence.
 
 So you could have a shorter config file:
 <pre>
@@ -59,7 +59,7 @@ bin/naarad --i test/data/logs/ -o ~/tmp/naarad -c template:sar
 
 ### User-defined Templates
 
-For repeated usage, you can also define your own configs in $HOME/.naarad/templates.txt and use them in command line. The format of templates.txt should be something like this (template name followed by template location):
+For repeated usage, you can also define your own configs in `$HOME/.naarad/templates.txt` and use them in command line. The format of `templates.txt` should be something like this (template name followed by template location):
 <pre>
 template:conf1 http://your-webserver.org/naarad-conf/config1 
 template:conf2 http://your-webserver.org/naarad-conf/config2
@@ -70,7 +70,7 @@ Naarad supports basic calculation over a single metric. In particular, it suppor
 * rate - calculate rate of a metric defined as difference in 2 consecutive data points divided by the time difference. Or, (V[n+1) - V[n])/(T[n+1] - T[n])
 * diff - calculate diff if a metric, defined as the difference in 2 consecutive data points. Or, (V[n+1) - V[n])
 
-These metrics can be defined by adding a calc_metrics option in metric definition. Example config:
+These metrics can be defined by adding a `calc_metrics` option in metric definition. Example config:
 <pre>
 [GC]
 infile=/tmp/logs/loggc-small
@@ -80,14 +80,14 @@ calc_metrics=alloc-rate=rate(alloc) promo-rate=rate(promo) alloc-diff=diff(alloc
 
 ### SLAs
 
-Naarad also supports basic SLAs to pass or fail a performance run based on rules over metric stats. The SLA rules can be specified in the config in each metric section. The attribute name should be the sub_metric name with a '.sla' suffix and the value should be space separated list of rules. E.g.,
+Naarad also supports basic SLAs to pass or fail a performance run based on rules over metric stats. The SLA rules can be specified in the config in each metric section. The attribute name should be the sub_metric name with a `.sla` suffix and the value should be space separated list of rules. E.g.,
 
     [GC-machine1]
     infile=/tmp/logs/gc.log
     gc-options=GC alloc promo
     GC.sla=mean<0.05 p50<0.05 p99<0.05
 
-Naarad generates a results file for each metric called <metric-name>.sla.csv. The file reports each sla rule and whether it passed or failed. The csv columns are: sub_metric,stat_name,threshold,sla_type,stat_value,sla_passed
+Naarad generates a results file for each metric called `<metric-name>.sla.csv`. The file reports each sla rule and whether it passed or failed. The csv columns are: `sub_metric`,`stat_name`,`threshold`,`sla_type`,`stat_value`,`sla_passed`.
 
 <pre><code>GC,mean,0.05,lt,0.0365469535637,True
 GC,p50,0.05,lt,0.0352635,True
