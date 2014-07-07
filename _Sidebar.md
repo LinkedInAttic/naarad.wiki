@@ -9,8 +9,6 @@
 1. [Usage](Usage)
     1. [Data Collection](Usage#collecting-data--metrics)
     1. [Config](Usage#config)
-    1. [Templates](Usage#templates)
-    1. [User-defined templates](Usage#user-defined-templates)
     1. [Calculated Metrics](Usage#calculated-metrics)
     1. [SLAs](Usage#slas)
 1. [Examples](Examples) 
