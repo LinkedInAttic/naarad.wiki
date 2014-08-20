@@ -1,4 +1,4 @@
-Welcome to the luminol wiki!This wiki covers the following sections:
+Welcome to the luminol wiki! This wiki covers the following sections:
 * [Overview](#overview)
 * [Installation](#installation)
 * [Quick Start](#quick-start)
@@ -9,8 +9,11 @@ Welcome to the luminol wiki!This wiki covers the following sections:
 ***
 
 ### Overview
-Luminol is a light weight python library for time series data analysis. The two major functionalities it supports are anomaly detection and correlation. It can be used to investigate possible causes of anomaly. You collect time series data and Luminol can:
-* Given a time series, detect if the data contains any anomaly and gives you back a time window where the anomaly happened in, a time stamp where the anomaly reaches its severity, and a score indicating how severe is the anomaly compare to others in the time series.
+Luminol is a light weight python library for time series data analysis. The two major functionalities it supports are **anomaly detection** and **correlation**. Correlation can be used to investigate possible root causes of anomaly. You collect time series data and Luminol can:
+* Given a time series, detect if the data contains any anomaly and give you 
+    * a time window where the anomaly happened
+    * a time stamp where the anomaly reaches its severity, and
+    * a score indicating how severe is the anomaly compare to others in the time series.
 * Given two time series, help find their correlation coefficient. Since the correlation mechanism allows a shift room, you are able to correlate two peaks that are slightly apart in time.
 
 Luminol is configurable in a sense that you can choose which specific algorithm you want to use for anomaly detection or correlation. In addition, the library does not rely on any predefined threshold on the values of a time series. Instead, it assigns each data point an anomaly score and identifies anomalies using the scores.  
