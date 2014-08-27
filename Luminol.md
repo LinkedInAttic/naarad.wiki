@@ -38,31 +38,37 @@ the most up-to-date version of the library is 0.1.
 
 ### Quick Start
 This is a quick start guide for using luminol for time series analysis.
-
-1. import the library
+* Step 1: import the library
    ```python
    import luminol
    ```
 
-2. conduct anomaly detection on a single time series ts.
+* Step 2: conduct anomaly detection on a single time series ts. 
    ```python
    detector = luminol.anomaly_detector.AnomalyDetector(ts)
    anomalies = detector.get_anomalies()
    ```
+   [AnomalyDetector API](#api) is here, and ts can have one of the following type:
+   ```python
+   1. string: # path to a csv file
+   2. dict: # timestamp -> value
+   3. lumnol.modules.time_series.TimeSeries
+   ```
 
-3. if there is anomaly, correlate the first anomaly period with a secondary time series ts2.
+* Step 3: if there is anomaly found above from time series ts, correlate the first anomaly period with a secondary time series ts2.
    ```python
    if anomalies:
      time_period = anomalies[0].get_time_window()
      correlator = luminol.correlator.Correlator(ts, ts2, time_period)
    ```
+   anomalies is a list of [Anomaly Object](#modules), and [Correlator API](#api) is here.
 
-4. print the correlation coefficient
+* Step 4: print the correlation coefficient
    ```python
    print correlator.get_correlation_result().coefficient
    ```
 
-These are really simple use of luminol. For information of the parameter types, return types and optional parameters, please refer to the API.
+These are really simple use of luminol. For information of the parameter types, return types and optional parameters, please refer to the [API](#api). For more examples, see [here](#example).
 
 ***
 
