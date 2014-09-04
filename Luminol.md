@@ -40,7 +40,7 @@ the most up-to-date version of the library is 0.1.
 This is a quick start guide for using luminol for time series analysis.
 * Step 1: import the library
    ```python
-   import luminol
+   from luminol import anomaly_detector, correlator
    ```
 
 * Step 2: conduct anomaly detection on a single time series ts. 
