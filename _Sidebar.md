@@ -13,5 +13,6 @@
     1. [SLAs](Usage#slas)
 1. [Examples](Examples) 
 1. [Screenshots](Screenshots) 
+1. [Video Walk-Through](Video Walk-Through)
 1. [Troubleshooting](Troubleshooting)
 1. [Luminol](Luminol)
